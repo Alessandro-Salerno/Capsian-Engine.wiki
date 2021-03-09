@@ -21,7 +21,7 @@ Then, follow these steps:
         "Every string is a line"
     ],
     "files": [
-        "every string is a file. Do NOT include src\ in the file paths!"
+        "every string is a file. Do NOT include src\\ in the file paths!"
     ]
 }
 ```
