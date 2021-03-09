@@ -14,8 +14,14 @@ Then, follow these steps:
 ```json
 {
     "name": "you package's name",
+    "capsian": "The capsian version for which you're developing (Like #2021.2.1)",
+    "version": "The package's version (Like 1.0.0)",
+    "description": [
+        "Write your description here",
+        "Every string is a line"
+    ],
     "files": [
-        "main.py"
+        "every string is a file. Do NOT include src\ in the file paths!"
     ]
 }
 ```
