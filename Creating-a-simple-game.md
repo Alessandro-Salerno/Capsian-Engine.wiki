@@ -28,7 +28,7 @@ class MyScript(Script):
     def on_start(self, time) -> None:
         global window, camera
         camera = PerspectiveCamera()
-        window = Widnow3D(
+        window = Window3D(
             camera, # Tells the window to use the new camera
             vsync=False, # Disables Vertical Sync
             width=1280, # Sets the width to 1280 px
