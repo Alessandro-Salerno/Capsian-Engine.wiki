@@ -182,7 +182,7 @@ from addons  import *
 class GenerateCube(Script):
     def on_start(self, time) -> None:
         @engine.default_clock.Schedule.loop(interval = 0.3) # Seconds
-        def generate_particles(delta: flaot) -> None:
+        def generate_particles(delta: float) -> None:
             s = Scene3D(engine.main_camera)
             
             Particles3D(
