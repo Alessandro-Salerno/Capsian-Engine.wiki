@@ -245,9 +245,9 @@ A Keyboard Input Handler Component is used to get input from the keyboard.
 ```python
 from Capsian import *
 from addons  import *
+# With this, make sure the entity you're attaching the component to is active. If it is not, then you won't be able to use the on_key_held method
 
-
-@IndependentComponent
+@camera.components.component()
 class MyKeyboard(KeyboardInputHandler):
     def on_key_press(self, symbol, modifiers) ->None:
         # What should happen when a key is pressed.
