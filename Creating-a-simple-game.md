@@ -22,22 +22,13 @@ Inside the newly created script, there are a few things you should do before eve
 from Capsian import *
 from addons  import *
 
-
-@IndependentComponent
-class MyScript(Script):
-    def on_start(self, time) -> None:
-        global window, camera
-        camera = PerspectiveCamera()
-        window = Window3D(
-            camera, # Tells the window to use the new camera
-            vsync=False, # Disables Vertical Sync
-            width=1280, # Sets the width to 1280 px
-            height=720 # Sets the height to 720 px
-        )
-
-
-    def on_close(self, time) -> None:
-        # What should happen when the program is closed
+camera = PerspectiveCamera()
+window = Window3D(
+    camera, # Tells the window to use the new camera
+    vsync=False, # Disables Vertical Sync
+    width=1280, # Sets the width to 1280 px
+    height=720 # Sets the height to 720 px
+)
 ```
 
 It is recommended that you use just on Script component per file, these can get pretty messy. 
